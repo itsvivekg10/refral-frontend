@@ -1,0 +1,189 @@
+/* ------------------------------
+   GLOBAL
+------------------------------ */
+body {
+  font-family: "Inter", sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  padding: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ------------------------------
+   SEARCH COMPONENT WRAPPER
+------------------------------ */
+.search-wrapper {
+  margin: 20px;
+}
+
+/* ==============================
+   DIALOG / MODAL
+============================== */
+.dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.dialog-box {
+  width: 90%;
+  max-width: 450px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  animation: slideUp 0.35s ease-in-out;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.dialog-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+.dialog-sub {
+  margin: 6px 0 18px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* ------------------------------
+   FORM STYLING
+------------------------------ */
+.referral-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.referral-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.referral-form input {
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.referral-form input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+}
+
+.submit-ref-btn {
+  background: #4f46e5;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.25s;
+}
+
+.submit-ref-btn:hover {
+  background: #3e36c7;
+}
+
+.dialog-close-btn {
+  background: #ddd;
+  color: #333;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.dialog-close-btn:hover {
+  background: #c8c8c8;
+}
+
+small {
+  font-size: 12px;
+  color: #888;
+}
+
+/* ------------------------------
+   USER CARD LIST WRAPPER
+------------------------------ */
+.user-list-container {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   /* 3 cards in 1 row */
+  gap: 15px;
+}
+
+
+/* ------------------------------
+   ANIMATIONS
+------------------------------ */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* ------------------------------
+   RESPONSIVE
+------------------------------ */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .dialog-box {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .referral-form input {
+    padding: 8px;
+  }
+
+  .submit-ref-btn,
+  .dialog-close-btn {
+    padding: 10px;
+  }
+}

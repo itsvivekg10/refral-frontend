@@ -1,0 +1,87 @@
+.usercard-container {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  margin: 12px auto;
+}
+
+.usercard-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-icon {
+  background: #eef3ff;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.user-info {
+  flex-grow: 1;
+  margin-left: 12px;
+}
+
+.user-name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+
+.status-badge.pending {
+  background: #666;
+}
+
+.status-badge.reviewed {
+  background: orange;
+}
+
+.status-badge.hired {
+  background: green;
+}
+
+.delete-icon {
+  cursor: pointer;
+  color: #d9534f;
+}
+
+.user-details {
+  margin-top: 16px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0;
+  color: #444;
+}
+
+.resume-link {
+  color: #0066ff;
+  text-decoration: underline;
+  font-size: 15px;
+  display: block;
+  margin-top: 6px;
+}
+
+.update-status-section {
+  margin-top: 18px;
+}
+
+.status-select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
